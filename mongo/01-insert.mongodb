@@ -1,0 +1,6 @@
+use("escuela");
+
+db.alumnos.insertOne({
+    "grado": "Lic",
+    "nombre": "Ana"
+});
